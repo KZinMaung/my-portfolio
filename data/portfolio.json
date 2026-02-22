@@ -1,0 +1,115 @@
+{
+    "hero": {
+        "name": "Jane Developer",
+        "title": "Full Stack Software Engineer",
+        "bio": "I build exceptional, accessible, and high-performance digital experiences.",
+        "socialLinks": {
+            "github": "https://github.com/example",
+            "linkedin": "https://linkedin.com/in/example",
+            "email": "jane.dev@example.com"
+        }
+    },
+    "about": {
+        "photo": "/placeholder.svg",
+        "description": "Hello! I'm a passionate software engineer who loves creating clean, elegant, and efficient solutions. I have experience working with modern web technologies such as Next.js, React, and Node.js. When I'm not coding, you can find me hiking or reading a good book."
+    },
+    "projects": [
+        {
+            "id": "1",
+            "title": "E-Commerce Dashboard",
+            "description": "A comprehensive seller dashboard with real-time analytics, inventory management, and order processing capabilities.",
+            "techStack": [
+                "Next.js",
+                "TypeScript",
+                "Tailwind CSS",
+                "Supabase"
+            ],
+            "liveDemo": "https://example.com/demo1",
+            "githubLink": "https://github.com/example/project1",
+            "thumbnail": "/placeholder.svg"
+        },
+        {
+            "id": "2",
+            "title": "Task Management App",
+            "description": "A collaborative task tracking application offering real-time updates, kanban boards, and team workflows.",
+            "techStack": [
+                "React",
+                "Node.js",
+                "PostgreSQL",
+                "Socket.io"
+            ],
+            "liveDemo": "https://example.com/demo2",
+            "githubLink": "https://github.com/example/project2",
+            "thumbnail": "/placeholder.svg"
+        },
+        {
+            "id": "3",
+            "title": "AI Content Generator",
+            "description": "A tool that leverages OpenAI's GPT models to generate high-quality blog posts and marketing copy.",
+            "techStack": [
+                "Next.js",
+                "OpenAI API",
+                "Framer Motion",
+                "MongoDB"
+            ],
+            "liveDemo": "https://example.com/demo3",
+            "githubLink": "https://github.com/example/project3",
+            "thumbnail": "/placeholder.svg"
+        }
+    ],
+    "experience": [
+        {
+            "id": "exp1",
+            "company": "Tech Innovators Inc.",
+            "role": "Senior Frontend Engineer",
+            "duration": "2021 - Present",
+            "responsibilities": [
+                "Led the migration of a legacy SPA to a modern Next.js application, improving load times by 40%.",
+                "Mentored junior developers and established code review guidelines.",
+                "Collaborated with design to implement a cohesive component library."
+            ]
+        },
+        {
+            "id": "exp2",
+            "company": "Web Solutions LLC",
+            "role": "Full Stack Developer",
+            "duration": "2018 - 2021",
+            "responsibilities": [
+                "Developed and maintained RESTful APIs using Node.js and Express.",
+                "Built responsive user interfaces with React and Redux.",
+                "Integrated third-party payment gateways for e-commerce clients."
+            ]
+        }
+    ],
+    "skills": {
+        "Frontend": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Framer Motion"
+        ],
+        "Backend": [
+            "Node.js",
+            "Express",
+            "Python",
+            "REST APIs"
+        ],
+        "Database": [
+            "PostgreSQL",
+            "MongoDB",
+            "Redis"
+        ],
+        "DevOps & Tools": [
+            "Git",
+            "Docker",
+            "AWS",
+            "CI/CD",
+            "Vercel"
+        ]
+    },
+    "contact": {
+        "heading": "Get In Touch",
+        "description": "I'm always open to new opportunities, collaborations, or just a chat. Feel free to reach out!"
+    }
+}
